@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Morphle</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="words.js"></script>
+    <script defer src="main.js"></script>
+  </head>
+
+  <body>
+    <div class="main">
+      <h1>Morphle</h1>
+      <p>
+        Morph the first word into the target word by changing one letter at a
+        time!
+      </p>
+
+      <p id="difficultyLabel"><span id="difficultySpan"></span></p>
+
+      <p id="feedbackPar"></p>
+
+      <div id="wordGridDiv"></div>
+      <br />
+      <hr />
+      <br />
+      <div id="targetWordDiv"></div>
+      <br />
+      <p>
+        <button id="hintBtn">Hint</button>
+        <button id="solutionBtn">Optimal Solution</button>
+      </p>
+
+      <p>
+        <select id="difficultySelect">
+          <option value="random">Random</option>
+          <option value="easy">Easy</option>
+          <option value="medium">Medium</option>
+          <option value="hard">Hard</option>
+          <option value="extreme">Extreme</option>
+        </select>
+        <button id="newGameBtn">New Game</button>
+      </p>
+    </div>
+    <footer><p>Made by Rutvah</p></footer>
+  </body>
+</html>
